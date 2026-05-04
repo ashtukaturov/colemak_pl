@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- macOS does NOT template-render user keyboard .icns files, so we
+       can't auto-adapt to theme like the system A/УК icons do. We pick
+       a single neutral mid-light gray (#9a9a9a) that stays visible on:
+         - light menu (white bg)
+         - dark menu (very dark gray bg)
+         - blue selection
+       Padding is small so the icon fills its slot like A/УК do. -->
+  <mask id="cutout" maskUnits="userSpaceOnUse">
+    <rect x="0" y="0" width="1024" height="1024" fill="white"/>
+
+    <!-- Large "CO" centered in the rect -->
+    <text x="512" y="660"
+          font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+          font-weight="800"
+          font-size="560"
+          text-anchor="middle"
+          fill="black"
+          letter-spacing="-15">CO</text>
+
+    <!-- Small "PL" cutout in the bottom-right corner of the rect -->
+    <text x="950" y="870"
+          font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+          font-weight="800"
+          font-size="170"
+          text-anchor="end"
+          fill="black">PL</text>
+  </mask>
+
+  <!-- Rect: 1.23:1 aspect, fills more of the canvas vertically than before -->
+  <rect x="8" y="102" width="1008" height="820" rx="170" ry="170"
+        fill="#888888" mask="url(#cutout)"/>
+</svg>
